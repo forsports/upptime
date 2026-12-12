@@ -1,7 +1,7 @@
 url: https://forsports.at
-status: up
-code: 200
-responseTime: 3212
-lastUpdated: 2026-12-11T11:50:27.140Z
+status: down
+code: 502
+responseTime: 57060
+lastUpdated: 2026-12-12T04:09:56.902Z
 startTime: 2021-01-08T17:06:51.000Z
 generator: Upptime <https://github.com/upptime/upptime>
