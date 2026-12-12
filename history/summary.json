@@ -12,8 +12,8 @@
     "uptimeYear": "99.82%",
     "time": 776,
     "timeDay": 631,
-    "timeWeek": 621,
-    "timeMonth": 689,
+    "timeWeek": 628,
+    "timeMonth": 690,
     "timeYear": 799,
     "dailyMinutesDown": {
       "2026-01-08": 848,
@@ -34,7 +34,7 @@
     "uptimeYear": "99.83%",
     "time": 1091,
     "timeDay": 1848,
-    "timeWeek": 1158,
+    "timeWeek": 1157,
     "timeMonth": 1093,
     "timeYear": 1169,
     "dailyMinutesDown": {
@@ -47,17 +47,17 @@
     "url": "https://forsports.at",
     "icon": "https://icons.duckduckgo.com/ip3/forsports.at.ico",
     "slug": "forsports",
-    "status": "up",
+    "status": "down",
     "uptime": "98.98%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "79.19%",
+    "uptimeMonth": "79.18%",
     "uptimeYear": "94.60%",
-    "time": 2532,
-    "timeDay": 3212,
-    "timeWeek": 2825,
-    "timeMonth": 1838,
-    "timeYear": 2611,
+    "time": 2630,
+    "timeDay": 30136,
+    "timeWeek": 10436,
+    "timeMonth": 3590,
+    "timeYear": 2749,
     "dailyMinutesDown": {
       "2026-01-08": 846,
       "2026-01-14": 56,
@@ -98,7 +98,8 @@
       "2026-11-26": 1440,
       "2026-11-25": 1440,
       "2026-11-24": 1440,
-      "2026-11-23": 887
+      "2026-11-23": 887,
+      "2026-12-12": 0
     }
   },
   {
@@ -110,13 +111,13 @@
     "uptime": "91.16%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "88.99%",
+    "uptimeMonth": "91.14%",
     "uptimeYear": "73.81%",
     "time": 1735,
     "timeDay": 856,
-    "timeWeek": 753,
+    "timeWeek": 740,
     "timeMonth": 757,
-    "timeYear": 1782,
+    "timeYear": 1781,
     "dailyMinutesDown": {
       "2026-01-08": 845,
       "2026-08-21": 532,
@@ -224,7 +225,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/jleeconsult.com.ico",
     "slug": "j-lee",
     "status": "down",
-    "uptime": "74.17%",
+    "uptime": "74.15%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -235,7 +236,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 745,
+      "2026-12-12": 251,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -598,8 +600,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2025-12-13": 1440,
-      "2025-12-12": 1440
+      "2025-12-13": 1440
     }
   }
 ]
